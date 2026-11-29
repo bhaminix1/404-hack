@@ -1,0 +1,17 @@
+# Netlify configuration for THE LOST ARCHIVE — RECOVERY ROOM 404
+#
+# Why this works:
+# 1. `publish = "."` serves static files from the project root.
+# 2. Because `force = true` is NOT set, existing files (/, /index.html,
+#    /styles.css, /script.js, /assets/*) are served normally with HTTP 200.
+# 3. Any arbitrary nonexistent route (e.g. /missing, /case/018, /a/b/c)
+#    matches the fallback rule below and serves /404.html with a genuine
+#    HTTP 404 status code (never an accidental HTTP 200 SPA rewrite).
+
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404

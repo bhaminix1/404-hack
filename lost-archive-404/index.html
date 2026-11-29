@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INVESTIGATION ARCHIVE — Kestrel Ridge Outpost 04</title>
+  <meta name="description" content="Investigation Archive index for Kestrel Ridge Forestry Outpost 04.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="page-home">
+  <main class="crt-stage">
+    <div class="crt-housing">
+      <div class="crt-top-strip" aria-hidden="true">
+        <span class="crt-vents">||| ||| ||| |||</span>
+        <span class="crt-model-stamp">KESTREL-CRT // MOD. 89-A</span>
+        <span class="crt-vents">||| ||| ||| |||</span>
+      </div>
+
+      <div class="crt-bezel">
+        <div class="crt-screen" id="crt-screen">
+          <div class="crt-glass-reflection" aria-hidden="true"></div>
+          <div class="crt-scanlines" aria-hidden="true"></div>
+          <div class="crt-vignette" aria-hidden="true"></div>
+
+          <div class="home-shell">
+            <header class="home-header">
+              <div class="home-title-bar">
+                <span class="badge badge-amber">INDEX.SYS</span>
+                <span class="home-path">PATH: C:\ARCHIVE\</span>
+                <span class="home-clock">REC. 1989-10-14</span>
+              </div>
+              <h1 class="home-heading">INVESTIGATION ARCHIVE</h1>
+              <p class="home-subtitle">
+                KESTREL RIDGE FORESTRY &amp; ACOUSTIC SURVEY — STATION 04 // ALDER BASIN SECTOR
+              </p>
+            </header>
+
+            <section class="home-notice" aria-label="Case status">
+              <div class="notice-row">
+                <span class="status-dot status-warn" aria-hidden="true"></span>
+                <strong>CASE REF:</strong> KR-04-ML &nbsp;|&nbsp; <strong>STATUS:</strong> PARTIAL BACKUP MOUNTED
+              </div>
+              <p class="notice-copy">
+                Station terminal recovered from Outpost 04 following the disappearance of field researcher
+                <strong>Maren Lindqvist</strong>. Primary index intact. Local sector directory
+                <code>/outpost-04/lost-sector</code> reports missing links and damaged sectors.
+              </p>
+            </section>
+
+            <section class="home-directory" aria-label="Archive directory listing">
+              <div class="dir-header">
+                <span>ENTRY</span>
+                <span>TYPE</span>
+                <span>STATUS</span>
+              </div>
+
+              <ul class="dir-list">
+                <li class="dir-item">
+                  <span class="dir-name">01 // STATION_MANIFEST.TXT</span>
+                  <span class="dir-meta">TXT</span>
+                  <span class="badge badge-green">INTACT</span>
+                </li>
+                <li class="dir-item dir-item-detail">
+                  Outpost 04 established 1984 at 44.7N, 12.8E. Automated seismic &amp; VHF telemetry unit.
+                  Unmanned after 14 Oct, 03:17 AM.
+                </li>
+
+                <li class="dir-item">
+                  <span class="dir-name">02 // PERSONNEL_ROSTER.LOG</span>
+                  <span class="dir-meta">LOG</span>
+                  <span class="badge badge-green">INTACT</span>
+                </li>
+                <li class="dir-item dir-item-detail">
+                  Lead Operator: M. Lindqvist (ID: ML-04). Last radio check-in: 02:40 AM. Emergency log
+                  cut off at 03:17 AM.
+                </li>
+
+                <li class="dir-item dir-item-missing">
+                  <span class="dir-name">03 // LOST_SECTOR_017</span>
+                  <span class="dir-meta">DIR</span>
+                  <span class="badge badge-red">404 // DAMAGED</span>
+                </li>
+                <li class="dir-item dir-item-detail">
+                  Unindexed terminal partition discovered on local floppy &amp; internal drive. Accessing
+                  this missing directory launches the Station 04 Recovery Room.
+                </li>
+              </ul>
+            </section>
+
+            <footer class="home-actions">
+              <a class="retro-btn retro-btn-primary" href="/outpost-04/lost-sector">
+                [ ACCESS MISSING DIRECTORY — RECOVERY 404 ]
+              </a>
+              <a class="retro-btn" href="/404.html">
+                [ OPEN /404.HTML DIRECTLY ]
+              </a>
+            </footer>
+          </div>
+        </div>
+      </div>
+
+      <div class="crt-hardware-bar">
+        <div class="crt-led-group">
+          <span class="crt-led crt-led-on" aria-hidden="true"></span>
+          <span class="crt-hw-label">PWR</span>
+          <span class="crt-hw-divider">|</span>
+          <span class="crt-hw-label">MODE: INDEX 200</span>
+        </div>
+        <div class="crt-knob-group">
+          <button type="button" class="crt-hw-btn" data-crt-action="degauss">DEGAUSS</button>
+          <button type="button" class="crt-hw-btn" data-crt-action="scanlines">SCANLINES</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
