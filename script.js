@@ -729,7 +729,7 @@ Do not trace this directory further. Return to the main archive."${bonusTelemetr
             ARCHIVE INCOMPLETE.<br>
             ORIGINAL DIRECTORY AVAILABLE.
           </p>
-          <a class="retro-btn retro-btn-primary" href="/">
+          <a class="retro-btn retro-btn-primary" href="/404-hack/">
             [ RETURN TO HOME DIRECTORY ]
           </a>
         </div>
